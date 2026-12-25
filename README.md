@@ -13,6 +13,10 @@ The work focuses on sound analysis: leakage-free validation, calibrated probabil
 
 ---
 
+## Architecture
+
+![Healthcare Claim Fraud Ranking Architecture](assets/architecture.svg)
+
 ## Preliminary Round — Healthcare Claim Fraud
 
 **Task.** Score every claim by fraud risk. Only the top 5% of claims (`K = ⌊0.05N⌋`) can be audited, so what matters is how many fraud cases end up in that portfolio. Leaderboard: [Kaggle — Preliminary Round DAC 2026](https://www.kaggle.com/competitions/preliminary-round-dac-2026/leaderboard).
